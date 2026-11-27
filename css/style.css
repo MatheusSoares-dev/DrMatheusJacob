@@ -1,0 +1,14 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Iron: #63667c;
+    --white: #e5dfd7;
+    --camel: #bc935cff;
+    --clay-soil: #764435ff;
+    --jet-black: #111f26;
+}
+
