@@ -9,11 +9,12 @@
     --white: #efe9e2;
     --camel: #bc935cff;
     --clay-soil: #764435ff;
-    --jet-black: #0f1416;
+    --jet-black: #141210;  
     --fontText: "Inter", sans-serif;
     --fontTitulo: "Cinzel Decorative", serif;
 
 }
+
 
 body {
     font-family: var(--fontText);
