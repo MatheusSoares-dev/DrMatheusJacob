@@ -80,7 +80,7 @@ nav {
     padding: 1rem;
     gap: 3rem;
     text-decoration: none;
-    
+
 
 }
 
@@ -253,9 +253,9 @@ nav {
     display: flex;
     flex-direction: column;
     text-align: center;
-    gap: 1rem;
+    gap: 1.5rem;
 
-    h3{
+    h3 {
         font-family: var(--fontTitulo);
         position: relative;
     }
@@ -275,3 +275,38 @@ nav {
     font-weight: 500;
     color: var(--Iron);
 }
+
+.sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 5rem 2rem;
+}
+
+.img-sobre {
+    width: 30%;
+    padding-right: 4rem;
+    img {
+        border-radius: 16px;
+        width: 100%
+    }
+}
+
+.area-sobre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    width: 70%;
+}
+
+.texto-sobre, .area {
+    display: flex;
+    flex-direction: column;
+    
+    gap: 2rem;
+    width: 50%;
+}
+
