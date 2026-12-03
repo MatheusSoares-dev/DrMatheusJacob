@@ -281,15 +281,18 @@ nav {
     justify-content: center;
     align-items: center;
     width: 100%;
-    padding: 5rem 2rem;
+    padding: 5rem 3rem;
 }
 
 .img-sobre {
     width: 30%;
-    padding-right: 4rem;
+    overflow: hidden;
+    border-radius: 16px;
+
     img {
-        border-radius: 16px;
-        width: 100%
+        width: 100%;
+        object-fit: cover;
+        scale: 1;
     }
 }
 
@@ -299,14 +302,54 @@ nav {
     align-items: center;
     flex-direction: column;
     gap: 2rem;
-    width: 70%;
+    width: 60%;
+
+    & h2 {
+        font-weight: 200;
+        font-family: var(--fontSubTitulo);
+    }
 }
 
-.texto-sobre, .area {
+.texto-sobre,
+.area {
     display: flex;
     flex-direction: column;
-    
     gap: 2rem;
     width: 50%;
+}
+
+.texto-sobre {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--camel);
+
+    p {
+        line-height: 160%;
+        font-weight: 500;
+        color: var(--Iron);
+        letter-spacing: 2.5px;
+    }
+
+}
+
+.area {
+    border-bottom: 1px solid var(--camel);
+    padding-bottom: 1rem;
+
+    p {
+        line-height: 160%;
+        font-weight: 500;
+        color: var(--Iron);
+        letter-spacing: 2.5px;
+    }
+}
+
+.scroll {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    color: var(--clay-soil);
 }
 
